@@ -71,7 +71,7 @@ export function initPaymentFailureBanner(): () => void {
       </svg>
       <span>Payment failed. Update your payment method to keep your subscription active.</span>
       <button id="pf-update-btn" style="background:#fff;color:#dc2626;border:none;border-radius:4px;padding:4px 12px;font-weight:600;font-size:12px;cursor:pointer;white-space:nowrap;">Update Payment</button>
-      <button id="pf-dismiss-btn" style="background:transparent;color:#fff;border:none;cursor:pointer;font-size:18px;padding:0 4px;line-height:1;">&times;</button>
+      <button id="pf-dismiss-btn" aria-label="Dismiss" style="background:transparent;color:#fff;border:none;cursor:pointer;font-size:18px;padding:0 4px;line-height:1;">&times;</button>
     `, "legacy direct innerHTML migration"));
 
     document.body.appendChild(banner);
