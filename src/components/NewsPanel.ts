@@ -217,6 +217,7 @@ export class NewsPanel extends Panel {
     this.summaryBtn.className = 'panel-summarize-btn';
     setTrustedHtml(this.summaryBtn, trustedHtml('✨', "legacy direct innerHTML migration"));
     this.summaryBtn.title = t('components.newsPanel.summarize');
+    this.summaryBtn.setAttribute('aria-label', t('components.newsPanel.summarize') || 'Summarize news');
     this.summaryBtn.addEventListener('click', () => {
       track('news-summarize', { panelId: this.panelId });
       this.handleSummarize();
